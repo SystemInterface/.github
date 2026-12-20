@@ -6,7 +6,7 @@
 
 ## What we do
 
-| | |
+| Area | What you get |
 |---|---|
 | **Industrial IoT** | Data from machines, sensors and devices is collected automatically and shown where you need it, with an alert when something stops. |
 | **Systems integration** | Machines, business software and spreadsheets are connected, so the data is in one place and reaches the decisions. |
